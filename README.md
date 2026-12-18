@@ -68,7 +68,7 @@ I'm a software engineer from Lahore who builds products end to end: I scope the 
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LLM_integration-0E1015?style=flat-square&logo=openai&logoColor=5EEAD4" alt="LLM integration">
+  <img src="https://img.shields.io/badge/LLM_integration-0E1015?style=flat-square&logo=robotframework&logoColor=5EEAD4" alt="LLM integration">
   <img src="https://img.shields.io/badge/JWT_auth-0E1015?style=flat-square&logo=jsonwebtokens&logoColor=5EEAD4" alt="JWT">
   <img src="https://img.shields.io/badge/i18n_%2F_RTL-0E1015?style=flat-square&logo=googletranslate&logoColor=5EEAD4" alt="i18n">
   <img src="https://img.shields.io/badge/System_design-0E1015?style=flat-square&logo=diagramsdotnet&logoColor=5EEAD4" alt="System design">
