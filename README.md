@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://hamzzaamirr.github.io"><img src="assets/banner.svg" alt="Hamza Amir, Software Engineer" width="100%"></a>
+  <a href="https://hamzzaamirr.github.io"><img src="assets/banner-min.svg" alt="Hamza Amir, Software Engineer" width="100%"></a>
 </p>
 
 <p align="center">
@@ -10,8 +10,8 @@
 
 I'm a software engineer from Lahore. I scope problems, plan the solution and ship it end to end. Right now I'm building **DiPGOS**, a multi-company construction project management platform, at **Indus Technology Solutions**.
 
-<img src="assets/work.svg" alt="Selected work on DiPGOS: Document Transmittals, AI Revision Comparison, Super Admin Panel, Internationalization, Authentication and Sessions, Notification Bell" width="100%">
+<img src="assets/work-min.svg" alt="Selected work on DiPGOS: Document Transmittals, AI Revision Comparison, Super Admin Panel, Internationalization, Authentication and Sessions, Notification Bell" width="100%">
 
-<img src="assets/stack.svg" alt="Stack: React, TypeScript, Python, FastAPI, Node.js, PostgreSQL, Redis, MongoDB" width="100%">
+<img src="assets/stack-min.svg" alt="Stack: React, TypeScript, Python, FastAPI, Node.js, PostgreSQL, Redis, MongoDB" width="100%">
 
-<img src="assets/experience.svg" alt="Experience: Software Engineering Intern at Indus Technology Solutions; MERN Stack Intern at PITB" width="100%">
+<img src="assets/experience-min.svg" alt="Experience: Software Engineering Intern at Indus Technology Solutions; MERN Stack Intern at PITB" width="100%">
